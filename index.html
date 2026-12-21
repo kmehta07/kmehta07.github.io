@@ -49,7 +49,7 @@ a{color:var(--a2)}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow);transition:transform .25s}
 .stat:hover{transform:translateY(-4px) rotate(-1deg)}
 .stat b{display:block;font-size:40px;line-height:1.1;font-weight:800}
-.stat span{color:var(--muted);font-size:14px}
+.stat>span{color:var(--muted);font-size:14px}
 .s1 b{color:var(--a1)}.s2 b{color:var(--a2)}.s3 b{color:var(--a3)}.s4 b{color:var(--a4)}
 .reveal{opacity:1}
 .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
@@ -265,7 +265,7 @@ details[open] summary::before{content:"− "}
 </style>
 <section id="skills" class="wrap">
 <h2 class="h2 reveal">My toolbox</h2>
-<p class="lede reveal">Click a tool to light up the roles where I used it.</p>
+<p class="lede reveal">Click a tool to jump to the roles where I used it.</p>
 <p id="skillnote" aria-live="polite"></p>
 <div class="skillgrid">
 <div class="sk reveal"><h3>🤖 AI &amp; Automation</h3><button class="chip" data-k="llms">LLMs</button><button class="chip" data-k="agentic ai">Agentic AI</button><button class="chip" data-k="rag">RAG</button><button class="chip">LangGraph</button><button class="chip" data-k="mcp">MCP</button><button class="chip" data-k="gemini">Gemini</button><button class="chip" data-k="qdrant">Qdrant</button><button class="chip" data-k="power apps">Power Apps</button><button class="chip" data-k="power automate">Power Automate</button><button class="chip" data-k="copilot studio">Copilot Studio</button></div>
@@ -326,7 +326,8 @@ document.querySelectorAll('.chip[data-k]').forEach(function(c){c.classList.add('
   if(active===k){active=null;items.forEach(function(li){li.classList.remove('dim','hide');li.firstElementChild.classList.remove('match')});note.textContent='';return}
   active=k;c.classList.add('on');var n=0;
   items.forEach(function(li){var j=li.firstElementChild,hit=(','+j.dataset.skills+',').indexOf(','+k+',')>-1;li.classList.remove('hide');li.classList.toggle('dim',!hit);j.classList.toggle('match',hit);if(hit)n++});
-  note.textContent=c.textContent+' shows up in '+n+(n===1?' role':' roles')+' below ↓ (click again to clear)';
+  note.textContent=c.textContent+' shows up in '+n+(n===1?' role':' roles')+' in my journey, now highlighted. Click it again to clear.';
+  document.getElementById('journey').scrollIntoView({behavior:'smooth'});
 }});
 // tap to flip on touch
 document.querySelectorAll('.flip').forEach(function(f){f.onclick=function(){f.classList.toggle('on')}});
