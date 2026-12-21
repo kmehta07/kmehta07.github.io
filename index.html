@@ -281,12 +281,13 @@ details[open] summary::before{content:"− "}
 <h2>My friends hand me the playlist. Every time.</h2>
 <p>Movies and music are what I love most outside work, mostly Indian films and music, plus the big Western event films on opening weekend. Picking the right song is really about reading the room. Try it: pick a moment.</p>
 <div class="moods" role="group" aria-label="Pick a moment">
-<button class="mood" data-c="#ff5e3a" data-l="ROAD<br>TRIP" data-v="Windows down, Bollywood singalongs, everyone knows the words.">🚗 Road trip</button>
-<button class="mood" data-c="#7b3fe4" data-l="HOUSE<br>PARTY" data-v="Start easy, build the energy, then the songs nobody can sit through.">🪩 House party</button>
-<button class="mood" data-c="#00b3a4" data-l="LATE<br>NIGHT" data-v="Slow, soulful tracks for when the conversation gets real.">🌙 Late night</button>
-<button class="mood" data-c="#ffb703" data-l="BIG<br>WIN" data-v="Something loud and cinematic. We earned a hero moment.">🏆 Big win</button>
+<button class="mood" data-c="#ff5e3a" data-l="ROAD<br>TRIP" data-pl="0P9dggdaDoci9GNWaqtjAt" data-v="Windows down, Bollywood singalongs, everyone knows the words.">🚗 Road trip</button>
+<button class="mood" data-c="#7b3fe4" data-l="HOUSE<br>PARTY" data-pl="3dkrbpXTye6GoxXLwpVgol" data-v="Rap on the aux. The volume only goes up from here.">🪩 House party</button>
+<button class="mood" data-c="#00b3a4" data-l="LATE<br>NIGHT" data-pl="4PtmDs4RIkvoytyUDhcVhS" data-v="Slow, soulful tracks for when the conversation gets real.">🌙 Late night</button>
+<button class="mood" data-c="#ffb703" data-l="BIG<br>WIN" data-pl="5b1HDDeayG4VyrLkGMoTB3" data-v="Something loud and cinematic. We earned a hero moment.">🏆 Big win</button>
 </div>
-<div class="np"><div class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i></div><div><small style="color:#b6aecd;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:11px">Now spinning</small><div id="vibe">Pick a moment above and I'll read the room.</div></div></div>
+<div class="np"><div class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i></div><div><small style="color:#b6aecd;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:11px">Now spinning</small><div id="vibe">Pick a moment above and I'll read the room, then press play.</div></div></div>
+<div id="player" style="margin-top:12px;border-radius:14px;overflow:hidden;display:none"></div>
 <p class="bridge">That same instinct is how I work. Before I build anything, I read the room: who's in it, what they need, what will land. It's a big reason the stakeholders I work with leave happy.</p>
 </div>
 </div>
@@ -403,6 +404,8 @@ document.querySelectorAll('.mood').forEach(function(m){m.onclick=function(){
   vin.classList.add('on');arm.classList.add('on');eq.classList.add('on');
   lbl.style.setProperty('--lbl',m.dataset.c);lbl.innerHTML=m.dataset.l;
   vibe.style.opacity=0;setTimeout(function(){vibe.textContent=m.dataset.v;vibe.style.opacity=1},200);
+  var pl=document.getElementById('player');
+  if(m.dataset.pl){pl.style.display='block';pl.innerHTML='<iframe title="Spotify playlist" src="https://open.spotify.com/embed/playlist/'+m.dataset.pl+'?utm_source=generator&theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border:0;display:block"></iframe>';}
 }});
 vibe.style.transition='opacity .2s';
 // tap to flip on touch
