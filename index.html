@@ -4,171 +4,335 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Keshin Mehta</title>
+<meta name="description" content="Keshin Mehta: Business Analyst and AI Automation Engineer. From automation in India to production AI in the US.">
 <style>
-:root{--bg:#fbfaf7;--ink:#1c1b19;--muted:#6b675f;--line:#e4e0d7;--card:#ffffff;--accent:#c4552d;--accent-soft:#f6e3da;--chip:#f1eee7}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141311;--ink:#f1eee8;--muted:#a39e94;--line:#2c2a26;--card:#1c1b18;--accent:#ec8a62;--accent-soft:#3a241b;--chip:#25231f}}
-:root[data-theme="dark"]{--bg:#141311;--ink:#f1eee8;--muted:#a39e94;--line:#2c2a26;--card:#1c1b18;--accent:#ec8a62;--accent-soft:#3a241b;--chip:#25231f}
+:root{--bg:#fffaf3;--ink:#1d1a2e;--muted:#5f5a72;--line:#ece4d8;--card:#ffffff;--a1:#ff5e3a;--a2:#7b3fe4;--a3:#00b3a4;--a4:#ffb703;--soft:#fff1e8;--chip:#f6f0ff;--shadow:0 10px 30px rgba(60,30,90,.08)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#15122a;--ink:#f6f2ff;--muted:#b6aecd;--line:#2e2848;--card:#1f1a3a;--a1:#ff7a59;--a2:#a77bff;--a3:#2fe0cf;--a4:#ffc94d;--soft:#2a2046;--chip:#2a2350;--shadow:0 10px 30px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--bg:#15122a;--ink:#f6f2ff;--muted:#b6aecd;--line:#2e2848;--card:#1f1a3a;--a1:#ff7a59;--a2:#a77bff;--a3:#2fe0cf;--a4:#ffc94d;--soft:#2a2046;--chip:#2a2350;--shadow:0 10px 30px rgba(0,0,0,.35)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:var(--accent)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .4s,color .4s}
+a{color:var(--a2)}
+.grad{background:linear-gradient(90deg,var(--a1),var(--a2) 55%,var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
 </style>
 </head>
 <body>
 <header>
-<div style="max-width:880px;margin:0 auto;padding:72px 16px 40px">
-<p style="margin:0 0 14px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600">My journey</p>
-<h1 style="margin:0;font-size:clamp(40px,8vw,68px);line-height:1.02;letter-spacing:-.02em;font-family:Georgia,'Times New Roman',serif;font-weight:500">Keshin Mehta</h1>
-<p style="margin:16px 0 0;font-size:clamp(18px,2.6vw,22px);color:var(--ink);max-width:640px">Business Analyst &amp; AI Automation Engineer. I turn manual HR, finance and R&amp;D work into AI agents, LLM apps and automations that people actually use.</p>
-<p style="margin:18px 0 0;font-size:15px;color:var(--muted)">Dallas, TX · <a href="mailto:keshinmehta25@gmail.com">keshinmehta25@gmail.com</a> · <a href="https://linkedin.com/in/keshinmehta">LinkedIn</a></p>
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:36px">
-<div style="flex:1 1 150px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px"><div style="font-size:30px;font-weight:600;color:var(--accent)">5+</div><div style="font-size:14px;color:var(--muted)">years automating real work</div></div>
-<div style="flex:1 1 150px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px"><div style="font-size:30px;font-weight:600;color:var(--accent)">20+</div><div style="font-size:14px;color:var(--muted)">solutions shipped</div></div>
-<div style="flex:1 1 150px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px"><div style="font-size:30px;font-weight:600;color:var(--accent)">1,000+</div><div style="font-size:14px;color:var(--muted)">people using them</div></div>
-<div style="flex:1 1 150px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px"><div style="font-size:30px;font-weight:600;color:var(--accent)">4</div><div style="font-size:14px;color:var(--muted)">industries: banking, healthcare, manufacturing, education</div></div>
+<nav style="position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)">
+<div style="max-width:1040px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:16px">
+<a href="#top" style="font-weight:800;font-size:18px;text-decoration:none;color:var(--ink)">keshin<span style="color:var(--a1)">.</span></a>
+<div style="display:flex;gap:16px;margin-left:auto;font-size:14px;font-weight:600;flex-wrap:wrap">
+<a href="#about" style="color:var(--muted);text-decoration:none">About</a>
+<a href="#journey" style="color:var(--muted);text-decoration:none">Journey</a>
+<a href="#impact" style="color:var(--muted);text-decoration:none">Impact</a>
+<a href="#skills" style="color:var(--muted);text-decoration:none">Skills</a>
+<a href="#contact" style="color:var(--muted);text-decoration:none">Contact</a>
+</div>
+<button id="theme" aria-label="Switch light or dark" style="border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;width:36px;height:36px;cursor:pointer;font-size:16px">◐</button>
+</div>
+</nav>
+<div id="top" style="position:relative;max-width:1040px;margin:0 auto;padding:80px 16px 64px">
+<div aria-hidden="true" class="blob" style="position:absolute;right:-60px;top:20px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--a4),var(--a1) 45%,var(--a2) 80%);filter:blur(40px);opacity:.45;z-index:-1"></div>
+<p style="display:inline-block;margin:0 0 18px;padding:6px 14px;border-radius:999px;background:var(--soft);color:var(--a1);font-weight:700;font-size:13px">👋 Hi, I'm Keshin</p>
+<h1 style="margin:0;font-size:clamp(40px,8vw,76px);line-height:1.02;letter-spacing:-.03em;font-weight:800">I turn manual work into <span class="grad" id="rotator">AI agents</span>.</h1>
+<p style="margin:22px 0 0;font-size:clamp(17px,2.4vw,21px);color:var(--muted);max-width:640px">Business Analyst &amp; AI Automation Engineer in Dallas. For 5+ years I've been finding the spreadsheets, hand-offs and repeat tasks that slow teams down, and replacing them with tools people actually like using.</p>
+<div style="display:flex;gap:12px;margin-top:30px;flex-wrap:wrap">
+<a href="#journey" style="background:linear-gradient(90deg,var(--a1),var(--a2));color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;box-shadow:var(--shadow)">Walk through my journey →</a>
+<a href="#contact" style="border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;padding:11px 20px;border-radius:12px">Say hello</a>
 </div>
 </div>
 </header>
 
 <style>
-.wrap{max-width:880px;margin:0 auto;padding:0 16px}
-.sec-h{font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:30px;margin:56px 0 8px;letter-spacing:-.01em}
-.sec-sub{color:var(--muted);margin:0 0 28px}
-.chapter{margin:36px 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.tl{position:relative;margin:0;padding:0 0 0 26px;list-style:none;border-left:2px solid var(--line)}
-.tl li{position:relative;margin:0 0 22px}
-.tl li::before{content:"";position:absolute;left:-33px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
-.tl li.now::before{background:var(--accent)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.when{font-size:13px;color:var(--muted);font-weight:500}
-.role{margin:4px 0 0;font-size:18px;font-weight:600}
-.org{margin:2px 0 10px;color:var(--muted);font-size:15px}
-.card ul{margin:0;padding-left:18px}
-.card li{margin:0 0 6px;font-size:15px}
-.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow);transition:transform .25s}
+.stat:hover{transform:translateY(-4px) rotate(-1deg)}
+.stat b{display:block;font-size:40px;line-height:1.1;font-weight:800}
+.stat span{color:var(--muted);font-size:14px}
+.s1 b{color:var(--a1)}.s2 b{color:var(--a2)}.s3 b{color:var(--a3)}.s4 b{color:var(--a4)}
+.reveal{opacity:1}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
 </style>
 <section class="wrap">
-<h2 class="sec-h">The path so far</h2>
-<p class="sec-sub">From engineering school in India to building production AI in the US, most recent first.</p>
+<div class="stats">
+<div class="stat s1 reveal"><b><span class="count" data-to="5">5</span>+</b><span>years automating real work</span></div>
+<div class="stat s2 reveal"><b><span class="count" data-to="20">20</span>+</b><span>solutions shipped</span></div>
+<div class="stat s3 reveal"><b><span class="count" data-to="1000">1,000</span>+</b><span>people using them</span></div>
+<div class="stat s4 reveal"><b><span class="count" data-to="4">4</span></b><span>industries: banking, healthcare, manufacturing, education</span></div>
+</div>
+</section>
 
-<p class="chapter">Chapter 3 · Building with AI (2025 – today)</p>
-<ol class="tl">
-<li class="now"><div class="card">
+<style>
+.h2{font-size:clamp(30px,5vw,44px);font-weight:800;letter-spacing:-.02em;margin:96px 0 10px}
+.lede{color:var(--muted);max-width:640px;margin:0 0 32px;font-size:17px}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+@media (max-width:760px){.about{grid-template-columns:1fr}}
+.about p{font-size:17px;margin:0 0 14px}
+.map{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}
+.stop{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed var(--line)}
+.stop:last-child{border-bottom:0}
+.pin{flex:0 0 38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:18px}
+.stop b{display:block}
+.stop small{color:var(--muted)}
+</style>
+<section id="about" class="wrap">
+<h2 class="h2 reveal">A bit about me</h2>
+<div class="about">
+<div class="reveal">
+<p>I trained as an engineer in <b>Instrumentation &amp; Control</b> at Nirma University in India, which is really the study of making systems run themselves. That idea stuck. My first jobs were in banking and wind energy, where I kept noticing smart people losing hours to Excel and copy-paste.</p>
+<p>So I started fixing it. First with Python, SQL and Power Platform, then, after moving to the US for my <b>Master's in Information Systems</b> at the University of Maryland, with LLMs, RAG and AI agents.</p>
+<p>Today I sit between the business and the tech. I like sitting down with an HR, finance or R&amp;D team, mapping how the work really happens, and then building the thing that gives them their week back.</p>
+</div>
+<div class="map reveal" aria-label="Places along the way">
+<div class="stop"><div class="pin" style="background:var(--soft)">🎓</div><div><b>Ahmedabad, India</b><small>B.Tech at Nirma University</small></div></div>
+<div class="stop"><div class="pin" style="background:var(--chip)">🏦</div><div><b>India</b><small>Automation for a national bank and a wind energy company</small></div></div>
+<div class="stop"><div class="pin" style="background:var(--soft)">🐢</div><div><b>College Park, MD</b><small>M.S. at the University of Maryland</small></div></div>
+<div class="stop"><div class="pin" style="background:var(--chip)">🤠</div><div><b>Dallas, TX</b><small>Building production AI today</small></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;transition:all .2s}
+.tab:hover{border-color:var(--a2)}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tl{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(var(--a1),var(--a2),var(--a3))}
+.tl>li{position:relative;margin:0 0 18px;transition:opacity .3s}
+.tl>li::before{content:"";position:absolute;left:-28px;top:22px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--a2)}
+.tl>li.now::before{background:var(--a1);border-color:var(--a1);box-shadow:0 0 0 6px color-mix(in srgb,var(--a1) 25%,transparent)}
+.tl>li.hide{display:none}
+.tl>li.dim{opacity:.25}
+.job{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.job:hover{transform:translateX(4px);border-color:var(--a2)}
+.job.match{border-color:var(--a3);box-shadow:0 0 0 3px color-mix(in srgb,var(--a3) 30%,transparent)}
+.when{font-size:13px;color:var(--muted);font-weight:600}
+.role{margin:4px 0 0;font-size:19px;font-weight:800}
+.org{margin:2px 0 0;color:var(--muted)}
+.hook{margin:10px 0 0;font-size:15px}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--a1);padding:2px 9px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.edu{background:linear-gradient(135deg,var(--soft),var(--chip))}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--a2);font-size:14px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+ ";}
+details[open] summary::before{content:"− "}
+.wins{margin:10px 0 0;padding-left:20px}
+.wins li{margin:0 0 6px;font-size:15px}
+</style>
+<section id="journey" class="wrap">
+<h2 class="h2 reveal">The journey</h2>
+<p class="lede reveal">Three chapters, newest first. Pick a chapter, or open any role to see what I built there.</p>
+<div class="tabs" role="tablist">
+<button class="tab on" data-ch="all">All</button>
+<button class="tab" data-ch="3">🤖 Building with AI</button>
+<button class="tab" data-ch="2">🐢 Maryland</button>
+<button class="tab" data-ch="1">🌱 Where it started</button>
+</div>
+<ol class="tl" id="tl">
+<li class="now" data-ch="3"><div class="job" data-skills="copilot studio,power automate,fabric,llms">
 <div class="when">Nov 2026 – Present <span class="tag">Now</span></div>
 <p class="role">Business AI &amp; Automation Engineer (Intern)</p>
 <p class="org">C.H. Guenther &amp; Son · Dallas, TX</p>
-<ul><li>Building an AI similarity search that classifies ingredients and raw materials across 50+ R&amp;D recipes to improve product formulation, with Microsoft Fabric, Copilot Studio, Power Automate and an internal LLM.</li></ul>
+<p class="hook">Teaching AI to understand recipes.</p>
+<details><summary>What I'm building</summary><ul class="wins"><li>An AI similarity search that classifies ingredients and raw materials across 50+ R&amp;D recipes to improve product formulation, with Microsoft Fabric, Copilot Studio, Power Automate and an internal LLM.</li></ul></details>
 </div></li>
-<li class="now"><div class="card">
+<li class="now" data-ch="3"><div class="job" data-skills="rag,gemini,qdrant,react,fastapi,llms,python">
 <div class="when">Sep 2026 – Present <span class="tag">Now</span></div>
 <p class="role">AI Software Engineer (Part-time)</p>
 <p class="org">School of Engineering, University of Maryland · College Park, MD</p>
-<ul>
-<li>Launched AI Librarian, a research chat assistant used by 1,000+ students across about 10 engineering courses.</li>
-<li>Built hybrid search over 300+ assignments with Qdrant, BM25 and contextual RAG (React, FastAPI, Gemini).</li>
-<li>Indexed 500+ documents into 4,000+ chunks, reaching 90% Recall@5 with answers in under 5 seconds and citations to guard against hallucinations.</li>
-<li>Delivered 50+ live assignments through an LLM builder that plans, writes and checks answers with Gemini code execution.</li>
-</ul>
+<p class="hook">Built AI Librarian, used by 1,000+ students.</p>
+<details><summary>What I built</summary><ul class="wins">
+<li>A research chat assistant for about 10 engineering courses, replacing manual searches through each department's files.</li>
+<li>Hybrid search over 300+ assignments with Qdrant, BM25 and contextual RAG (React, FastAPI, Gemini).</li>
+<li>500+ documents indexed into 4,000+ chunks, 90% Recall@5, answers in under 5 seconds, with citations to guard against hallucinations.</li>
+<li>50+ live assignments delivered through an LLM builder that plans, writes and checks answers with Gemini code execution.</li>
+</ul></details>
 </div></li>
-<li><div class="card">
+<li data-ch="3"><div class="job" data-skills="power automate,mcp,agentic ai,copilot studio,fabric,python,llms">
 <div class="when">Jun 2026 – Sep 2026</div>
 <p class="role">Business Analyst, Compensation (Contract)</p>
 <p class="org">Sheppard Pratt Health System · Baltimore, MD</p>
-<ul>
-<li>Classified 700+ job descriptions for FLSA compliance with a Power Automate screening flow, a rules-based Compensation Analyst agent (MCP, RBAC) and human review.</li>
-<li>Automated new-hire salary recommendations with an LLM benchmarking app that routes exceptions to VPs.</li>
+<p class="hook">700+ job descriptions classified with an AI agent and human review.</p>
+<details><summary>What I built</summary><ul class="wins">
+<li>FLSA compliance screening that pairs a Power Automate flow with a rules-based Compensation Analyst agent (MCP, RBAC) and human-in-the-loop review.</li>
+<li>An LLM benchmarking app for new-hire salary recommendations that routes exceptions to VPs.</li>
 <li>Retired 3 manual HR processes, including salary-survey prep.</li>
-</ul>
+</ul></details>
 </div></li>
-<li><div class="card">
+<li data-ch="3"><div class="job" data-skills="agentic ai,mcp,rag,llms,workday,ukg,adp,salesforce,sap">
 <div class="when">Oct 2025 – Jun 2026</div>
 <p class="role">AI Engineer (Contract)</p>
 <p class="org">Worldlink · Dallas, TX</p>
-<ul>
-<li>Replaced fixed BI dashboards for 25+ users with an agentic AI app that answers plain-English questions across UKG, Workday, ADP, SAP and Salesforce.</li>
-<li>Hardened 2 LLM apps for a Fortune 500 equipment maker, cutting wrong answers from about 20% to under 5% and response time from minutes to seconds.</li>
-<li>Built an AI GRC app for a global bank that took policy impact reviews from 2 hours to 20 minutes across 100+ policy updates.</li>
-<li>Prototyped 3 LLM tools for real-time temperature monitoring at a national convenience-store chain.</li>
-</ul>
+<p class="hook">Production AI for a Fortune 500 maker and a global bank.</p>
+<details><summary>What I built</summary><ul class="wins">
+<li>An agentic AI app that replaced fixed BI dashboards for 25+ users, answering plain-English questions across UKG, Workday, ADP, SAP and Salesforce.</li>
+<li>Hardened 2 LLM apps for a Fortune 500 equipment maker: wrong answers from about 20% to under 5%, responses from minutes to seconds.</li>
+<li>An AI GRC app for a global bank that took policy impact reviews from 2 hours to 20 minutes across 100+ updates.</li>
+<li>3 LLM prototypes for real-time temperature monitoring at a national convenience-store chain.</li>
+</ul></details>
 </div></li>
-</ol>
-
-<p class="chapter">Chapter 2 · Graduate school in the US (2024)</p>
-<ol class="tl">
-<li><div class="card">
+<li data-ch="2"><div class="job edu" data-skills="">
 <div class="when">Dec 2024</div>
-<p class="role">M.S. Information Systems</p>
+<p class="role">🎓 M.S. Information Systems</p>
 <p class="org">University of Maryland, College Park</p>
 </div></li>
-<li><div class="card">
+<li data-ch="2"><div class="job" data-skills="python,react,sql,llms,salesforce">
 <div class="when">Jan 2024 – Dec 2024</div>
 <p class="role">Business Analyst, AI</p>
 <p class="org">Extended Studies, University of Maryland · College Park, MD</p>
-<ul>
-<li>Cut course-approval time from weeks to days for 75+ requests a year with an LLM-powered Python/React app.</li>
-<li>Reduced data prep by 40% by merging 2 source systems into one governed database.</li>
-<li>Kept 100% audit compliance for 3 straight quarters by resolving 150+ data outliers.</li>
-</ul>
+<p class="hook">Course approvals: from weeks to days.</p>
+<details><summary>What I built</summary><ul class="wins">
+<li>An LLM-powered Python/React app that replaced a Salesforce process for 75+ requests a year.</li>
+<li>One governed database from 2 source systems, cutting data prep by 40%.</li>
+<li>100% audit compliance for 3 straight quarters after resolving 150+ data outliers.</li>
+</ul></details>
 </div></li>
-<li><div class="card">
+<li data-ch="2"><div class="job" data-skills="python,power automate,power apps">
 <div class="when">May 2024 – Aug 2024</div>
 <p class="role">Business Analyst (Intern)</p>
 <p class="org">Reingold · Alexandria, VA</p>
-<ul>
-<li>Improved forecast accuracy by about 20% by modeling resource demand with scikit-learn and statsmodels.</li>
-<li>Streamlined 3 payroll, HR and compensation processes, saving 30+ hours a week (about $75K a year in labor).</li>
-</ul>
+<p class="hook">30+ hours a week saved for HR and payroll.</p>
+<details><summary>What I built</summary><ul class="wins">
+<li>Resource demand models with scikit-learn and statsmodels that improved forecast accuracy by about 20%.</li>
+<li>Power Platform automations for 3 payroll, HR and compensation processes (about $75K a year in labor).</li>
+</ul></details>
 </div></li>
-</ol>
-
-<p class="chapter">Chapter 1 · Where it started, India (2020 – 2023)</p>
-<ol class="tl">
-<li><div class="card">
+<li data-ch="1"><div class="job" data-skills="power apps,power automate,python,sql,power bi">
 <div class="when">Sep 2021 – Jul 2023</div>
 <p class="role">Business Process Automation Engineer</p>
 <p class="org">KK Wind Solutions · India</p>
-<ul>
-<li>Cut new product introduction quotes from weeks to days, with zero calculation errors, by moving Excel to Power Platform.</li>
-<li>Gave 20+ VPs back 50+ hours per reporting cycle with a Python/SQL pipeline and live Power BI.</li>
-<li>Standardized metrics across 4 business units, cutting reporting escalations by about 60%.</li>
-</ul>
+<p class="hook">Quotes in days instead of weeks, with zero calculation errors.</p>
+<details><summary>What I built</summary><ul class="wins">
+<li>Moved new product introduction quoting from Excel to Power Platform.</li>
+<li>A Python/SQL pipeline and live Power BI that gave 20+ VPs back 50+ hours per reporting cycle.</li>
+<li>Shared metric definitions across 4 business units, cutting reporting escalations by about 60%.</li>
+</ul></details>
 </div></li>
-<li><div class="card">
+<li data-ch="1"><div class="job" data-skills="python,sql,power apps,power automate">
 <div class="when">Jan 2020 – Dec 2020</div>
 <p class="role">Business Automation Specialist</p>
 <p class="org">Acies · India</p>
-<ul>
-<li>Saved 200+ manual hours on a national bank's asset and liability reporting with a Python/SQL tool.</li>
-<li>Scaled service-desk support for 100+ relationship managers with a Power Platform tool.</li>
-</ul>
+<p class="hook">Where it began: 200+ hours saved for a national bank.</p>
+<details><summary>What I built</summary><ul class="wins">
+<li>A Python/SQL tool for the bank's asset and liability reporting.</li>
+<li>A Power Platform tool that scaled service-desk support for 100+ relationship managers.</li>
+</ul></details>
 </div></li>
-<li><div class="card">
+<li data-ch="1"><div class="job edu" data-skills="">
 <div class="when">May 2020</div>
-<p class="role">B.Tech, Instrumentation &amp; Control</p>
+<p class="role">🎓 B.Tech, Instrumentation &amp; Control</p>
 <p class="org">Nirma University · India</p>
 </div></li>
 </ol>
 </section>
 
 <style>
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.skills h3{margin:0 0 10px;font-size:15px}
-.chip{display:inline-block;font-size:13px;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin:0 6px 6px 0}
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.flip{perspective:900px;height:190px;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left}
+.flip .in{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.flip:hover .in,.flip:focus .in,.flip.on .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:18px;padding:20px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow)}
+.front{background:var(--card);border:1px solid var(--line)}
+.back{transform:rotateY(180deg);color:#fff}
+.face small{font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:11px;opacity:.75}
+.face b{font-size:30px;line-height:1.1;font-weight:800}
+.face p{margin:0;font-size:14px}
 </style>
-<section class="wrap">
-<h2 class="sec-h">What I work with</h2>
-<p class="sec-sub">The tools behind the work above.</p>
-<div class="skills">
-<div class="card"><h3>AI &amp; Automation</h3><span class="chip">LLMs</span><span class="chip">Agentic AI</span><span class="chip">RAG</span><span class="chip">LangGraph</span><span class="chip">MCP</span><span class="chip">Gemini</span><span class="chip">Qdrant</span><span class="chip">Power Apps</span><span class="chip">Power Automate</span><span class="chip">Copilot Studio</span></div>
-<div class="card"><h3>Data &amp; Engineering</h3><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">FastAPI</span><span class="chip">SQL</span><span class="chip">React</span><span class="chip">Databricks</span><span class="chip">Spark</span><span class="chip">Snowflake</span><span class="chip">Fabric</span><span class="chip">Docker</span><span class="chip">GCP</span><span class="chip">Git</span></div>
-<div class="card"><h3>Business Analysis &amp; BI</h3><span class="chip">Requirements gathering</span><span class="chip">Process mapping</span><span class="chip">Stakeholder management</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel</span></div>
-<div class="card"><h3>Enterprise Systems</h3><span class="chip">Workday</span><span class="chip">SAP SuccessFactors</span><span class="chip">UKG</span><span class="chip">ADP</span><span class="chip">Salesforce</span><span class="chip">ServiceNow</span></div>
+<section id="impact" class="wrap">
+<h2 class="h2 reveal">Before → after</h2>
+<p class="lede reveal">Hover or tap a card to see what changed.</p>
+<div class="flips">
+<button class="flip reveal"><div class="in"><div class="face front"><small>Before</small><b>2 hours</b><p>to assess how one policy change hits a global bank</p></div><div class="face back" style="background:linear-gradient(135deg,var(--a1),var(--a2))"><small>After</small><b>20 minutes</b><p>with an AI GRC app, across 100+ policy updates</p></div></div></button>
+<button class="flip reveal"><div class="in"><div class="face front"><small>Before</small><b>~20% wrong</b><p>answers from a Fortune 500 maker's LLM apps</p></div><div class="face back" style="background:linear-gradient(135deg,var(--a2),var(--a3))"><small>After</small><b>Under 5%</b><p>and minutes became seconds</p></div></div></button>
+<button class="flip reveal"><div class="in"><div class="face front"><small>Before</small><b>Weeks</b><p>to get a new course approved at Maryland</p></div><div class="face back" style="background:linear-gradient(135deg,var(--a3),var(--a2))"><small>After</small><b>Days</b><p>with an LLM-powered intake and approval app</p></div></div></button>
+<button class="flip reveal"><div class="in"><div class="face front"><small>Before</small><b>Manual search</b><p>through department files for every assignment</p></div><div class="face back" style="background:linear-gradient(135deg,var(--a4),var(--a1))"><small>After</small><b>1,000+ students</b><p>asking AI Librarian instead, with cited answers</p></div></div></button>
 </div>
 </section>
 
-<style>.foot{max-width:880px;margin:64px auto 0;padding:28px 16px 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}</style>
-<footer class="foot">
-<p style="margin:0;font-size:20px;color:var(--ink);font-family:Georgia,'Times New Roman',serif">Let's build something useful.</p>
-<p style="margin:8px 0 0"><a href="mailto:keshinmehta25@gmail.com">keshinmehta25@gmail.com</a> · <a href="https://linkedin.com/in/keshinmehta">linkedin.com/in/keshinmehta</a></p>
-</footer>
+<style>
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.sk h3{margin:0 0 12px;font-size:15px}
+.chip{display:inline-block;font:inherit;font-size:13px;font-weight:600;background:var(--chip);color:var(--ink);border:2px solid transparent;border-radius:999px;padding:4px 12px;margin:0 6px 8px 0;cursor:default;transition:all .2s}
+.chip.live{cursor:pointer}
+.chip.live:hover{border-color:var(--a2)}
+.chip.on{background:var(--a3);color:#fff}
+#skillnote{min-height:24px;font-weight:600;color:var(--a3);margin:0 0 16px}
+</style>
+<section id="skills" class="wrap">
+<h2 class="h2 reveal">My toolbox</h2>
+<p class="lede reveal">Click a tool to light up the roles where I used it.</p>
+<p id="skillnote" aria-live="polite"></p>
+<div class="skillgrid">
+<div class="sk reveal"><h3>🤖 AI &amp; Automation</h3><button class="chip" data-k="llms">LLMs</button><button class="chip" data-k="agentic ai">Agentic AI</button><button class="chip" data-k="rag">RAG</button><button class="chip">LangGraph</button><button class="chip" data-k="mcp">MCP</button><button class="chip" data-k="gemini">Gemini</button><button class="chip" data-k="qdrant">Qdrant</button><button class="chip" data-k="power apps">Power Apps</button><button class="chip" data-k="power automate">Power Automate</button><button class="chip" data-k="copilot studio">Copilot Studio</button></div>
+<div class="sk reveal"><h3>🛠️ Data &amp; Engineering</h3><button class="chip" data-k="python">Python</button><button class="chip" data-k="fastapi">FastAPI</button><button class="chip" data-k="sql">SQL</button><button class="chip" data-k="react">React</button><button class="chip">Databricks</button><button class="chip">Spark</button><button class="chip">Snowflake</button><button class="chip" data-k="fabric">Fabric</button><button class="chip">Docker</button><button class="chip">GCP</button><button class="chip">Git</button></div>
+<div class="sk reveal"><h3>📊 Business Analysis &amp; BI</h3><button class="chip">Requirements gathering</button><button class="chip">Process mapping</button><button class="chip">Stakeholder management</button><button class="chip" data-k="power bi">Power BI</button><button class="chip">Tableau</button><button class="chip">Excel</button></div>
+<div class="sk reveal"><h3>🏢 Enterprise Systems</h3><button class="chip" data-k="workday">Workday</button><button class="chip" data-k="sap">SAP SuccessFactors</button><button class="chip" data-k="ukg">UKG</button><button class="chip" data-k="adp">ADP</button><button class="chip" data-k="salesforce">Salesforce</button><button class="chip">ServiceNow</button></div>
+</div>
+</section>
+
+<style>
+.cta{margin:110px auto 0;max-width:1040px;padding:0 16px}
+.ctabox{border-radius:28px;padding:48px 28px;text-align:center;color:#fff;background:linear-gradient(135deg,var(--a1),var(--a2) 60%,var(--a3));box-shadow:var(--shadow)}
+.ctabox h2{margin:0;font-size:clamp(28px,5vw,44px);font-weight:800;letter-spacing:-.02em}
+.ctabox p{margin:10px auto 26px;max-width:520px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1d1a2e;font:inherit;font-weight:800;border:0;border-radius:12px;padding:13px 20px;margin:4px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.foot{text-align:center;color:var(--muted);font-size:14px;padding:36px 16px 48px}
+</style>
+<section id="contact" class="cta reveal">
+<div class="ctabox">
+<h2>Got a process that eats your week?</h2>
+<p>I'd love to hear about it. Reach out for AI, automation or analyst roles, or just to swap ideas.</p>
+<a class="btn" href="mailto:keshinmehta25@gmail.com">✉️ Email me</a>
+<button class="btn ghost" id="copy" data-email="keshinmehta25@gmail.com">Copy email</button>
+<a class="btn ghost" href="https://linkedin.com/in/keshinmehta" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</section>
+<footer class="foot">Made with curiosity in Dallas, TX · © Keshin Mehta</footer>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var root=document.documentElement;
+document.getElementById('theme').onclick=function(){
+  var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+  root.setAttribute('data-theme',dark?'light':'dark');
+};
+// rotating words
+var words=['AI agents','LLM apps','automations','hours saved','better decisions'],i=0,r=document.getElementById('rotator');
+setInterval(function(){i=(i+1)%words.length;r.style.opacity=0;setTimeout(function(){r.textContent=words[i];r.style.opacity=1},250)},2200);
+r.style.transition='opacity .25s';
+// reveal + counters
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('.count').forEach(function(c){var to=+c.dataset.to,t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1);c.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)});
+  io.unobserve(e.target)})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+// chapter tabs
+var items=document.querySelectorAll('#tl>li');
+document.querySelectorAll('.tab').forEach(function(b){b.onclick=function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+  items.forEach(function(li){li.classList.toggle('hide',b.dataset.ch!=='all'&&li.dataset.ch!==b.dataset.ch)});
+}});
+// skill highlighter
+var note=document.getElementById('skillnote'),active=null;
+document.querySelectorAll('.chip[data-k]').forEach(function(c){c.classList.add('live');c.onclick=function(){
+  var k=c.dataset.k;document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.toggle('on',x.dataset.ch==='all')});
+  if(active===k){active=null;items.forEach(function(li){li.classList.remove('dim','hide');li.firstElementChild.classList.remove('match')});note.textContent='';return}
+  active=k;c.classList.add('on');var n=0;
+  items.forEach(function(li){var j=li.firstElementChild,hit=(','+j.dataset.skills+',').indexOf(','+k+',')>-1;li.classList.remove('hide');li.classList.toggle('dim',!hit);j.classList.toggle('match',hit);if(hit)n++});
+  note.textContent=c.textContent+' shows up in '+n+(n===1?' role':' roles')+' below ↓ (click again to clear)';
+}});
+// tap to flip on touch
+document.querySelectorAll('.flip').forEach(function(f){f.onclick=function(){f.classList.toggle('on')}});
+// copy email
+var cp=document.getElementById('copy');cp.onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(cp.dataset.email).then(function(){cp.textContent='Copied ✓';setTimeout(function(){cp.textContent='Copy email'},1800)})};
+})();
+</script>
 </body>
 </html>
