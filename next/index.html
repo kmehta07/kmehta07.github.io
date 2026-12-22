@@ -476,7 +476,7 @@ var cp=document.getElementById('copy');cp.onclick=function(){navigator.clipboard
 <script>
 /* Ask my AI. Paste your Cloudflare Worker address between the quotes to switch it on. */
 (function(){
-const ASK_URL="";
+const ASK_URL="https://fancy-firefly-b842.keshinmehta.workers.dev/";
 const log=document.getElementById('asklog'),form=document.getElementById('askform'),q=document.getElementById('askq'),go=document.getElementById('askgo'),badge=document.getElementById('askBadge'),sug=document.querySelectorAll('#asksug button');
 if(!ASK_URL||!log)return;
 badge.textContent='NOW SHOWING';q.disabled=false;go.disabled=false;q.placeholder='Ask about my work';sug.forEach(b=>b.disabled=false);
