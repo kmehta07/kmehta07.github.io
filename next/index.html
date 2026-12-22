@@ -160,6 +160,19 @@ h2.big{font-size:clamp(48px,8vw,84px);margin:0;color:var(--paper)}
 .trailer p{color:var(--muted);margin:6px 0 0}
 .trailer .demo{margin-top:16px;background:#0a0807;border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13px;color:#cfc6b8}
 .trailer .demo .q{color:var(--gold)}
+.asklog{max-height:320px;overflow:auto;margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.asklog .demo{margin-top:0}
+.asklog .q{color:var(--gold);font-size:14px}
+.asklog .a{background:#0a0807;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;color:#e6ddcf;white-space:pre-wrap}
+.asksug{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.asksug button{background:transparent;border:1px solid var(--line);color:#cfc6b8;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.asksug button:hover:not(:disabled){border-color:var(--gold);color:var(--gold)}
+.askform{display:flex;gap:8px;margin-top:12px}
+.askform input{flex:1;min-width:0;background:#0a0807;border:1px solid var(--line);border-radius:8px;padding:11px 12px;color:var(--paper);font:inherit;font-size:15px}
+.askform input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.askform button{background:var(--gold);color:#140f0b;border:0;border-radius:8px;padding:0 18px;font-weight:700;font:inherit;font-weight:700;cursor:pointer}
+.ask button:disabled,.ask input:disabled{opacity:.5;cursor:not-allowed}
+.asknote{font-size:12px!important;margin-top:10px!important}
 
 /* intermission (music) */
 .inter{margin-top:30px;border-radius:14px;padding:30px 24px;background:#14101f;position:relative;overflow:hidden}
@@ -374,7 +387,11 @@ h2.big{font-size:clamp(48px,8vw,84px);margin:0;color:var(--paper)}
 <h2 class="big disp reveal">Trailer</h2>
 <p class="lede reveal">Something I'm building into this site, so you can test me instead of taking my word for it.</p>
 <div class="soon2">
-<div class="trailer reveal"><span class="rating">COMING SOON</span><h4>Ask my AI</h4><p>Ask anything about my work. It answers only from my projects, and links the proof.</p><div class="demo"><div class="q">› Has Keshin shipped RAG to real users?</div><div>Yes. AI Librarian serves 1,000+ students with hybrid search and cited answers. See Reel 1.</div></div></div>
+<div class="trailer ask reveal" id="ask"><span class="rating" id="askBadge">COMING SOON</span><h4>Ask my AI</h4><p>Ask anything about my work. It answers only from my projects and points you to the proof.</p>
+<div class="asklog" id="asklog" aria-live="polite"><div class="demo"><div class="q">› Has Keshin shipped RAG to real users?</div><div>Yes. AI Librarian serves 1,000+ students with hybrid search and cited answers. See Reel 1.</div></div></div>
+<div class="asksug" id="asksug"><button type="button" disabled>What did Keshin build at UMD?</button><button type="button" disabled>Which AI tools does Keshin use?</button><button type="button" disabled>What's the biggest before and after?</button></div>
+<form class="askform" id="askform"><input id="askq" maxlength="400" autocomplete="off" placeholder="Switching on soon" aria-label="Your question" disabled><button id="askgo" disabled>Ask</button></form>
+<p class="asknote">Answers come from an AI model and can be wrong. Email me to check anything.</p></div>
 </div>
 </div></section>
 
@@ -454,6 +471,25 @@ document.querySelectorAll('.mood').forEach(function(m){m.onclick=function(){
 }});
 // copy email
 var cp=document.getElementById('copy');cp.onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(cp.dataset.email).then(function(){cp.textContent='Copied ✓';setTimeout(function(){cp.textContent='Copy email'},1800)})};
+})();
+</script>
+<script>
+/* Ask my AI. Paste your Cloudflare Worker address between the quotes to switch it on. */
+(function(){
+const ASK_URL="";
+const log=document.getElementById('asklog'),form=document.getElementById('askform'),q=document.getElementById('askq'),go=document.getElementById('askgo'),badge=document.getElementById('askBadge'),sug=document.querySelectorAll('#asksug button');
+if(!ASK_URL||!log)return;
+badge.textContent='NOW SHOWING';q.disabled=false;go.disabled=false;q.placeholder='Ask about my work';sug.forEach(b=>b.disabled=false);
+let fresh=true,busy=false;
+function add(cls,text){const d=document.createElement('div');d.className=cls;d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+async function ask(text){text=text.trim().slice(0,400);if(!text||busy)return;busy=true;go.disabled=true;
+if(fresh){log.innerHTML='';fresh=false}
+add('q','› '+text);const a=add('a','Thinking…');
+try{const r=await fetch(ASK_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:text})});const j=await r.json().catch(()=>({}));a.textContent=j.answer||j.error||'Something went wrong. Please try again.'}
+catch(e){a.textContent="I couldn't reach Ask my AI just now. Please try again."}
+log.scrollTop=log.scrollHeight;busy=false;go.disabled=false}
+form.addEventListener('submit',e=>{e.preventDefault();const t=q.value;q.value='';ask(t)});
+sug.forEach(b=>b.addEventListener('click',()=>ask(b.textContent)));
 })();
 </script>
 </body>
