@@ -24,9 +24,9 @@ a{color:var(--a2)}
 <div style="display:flex;gap:16px;margin-left:auto;font-size:14px;font-weight:600;flex-wrap:wrap">
 <a href="#about" style="color:var(--muted);text-decoration:none">About</a>
 <a href="#journey" style="color:var(--muted);text-decoration:none">Journey</a>
-<a href="#offclock" style="color:var(--muted);text-decoration:none">Off the clock</a>
 <a href="#impact" style="color:var(--muted);text-decoration:none">Impact</a>
 <a href="#skills" style="color:var(--muted);text-decoration:none">Skills</a>
+<a href="#offclock" style="color:var(--muted);text-decoration:none">Off the clock</a>
 <a href="#contact" style="color:var(--muted);text-decoration:none">Contact</a>
 </div>
 <button id="theme" aria-label="Switch light or dark" style="border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;width:36px;height:36px;cursor:pointer;font-size:16px">◐</button>
@@ -231,79 +231,6 @@ details[open] summary::before{content:"− "}
 </ol>
 </section>
 
-<style>
-.oc{position:relative;border-radius:28px;padding:36px 24px;background:#14101f;color:#f6f2ff;overflow:hidden;box-shadow:var(--shadow)}
-.oc::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(255,94,58,.35),transparent 40%),radial-gradient(circle at 85% 80%,rgba(123,63,228,.45),transparent 45%);pointer-events:none}
-.oc>*{position:relative}
-.ocgrid{display:grid;grid-template-columns:300px 1fr;gap:32px;align-items:center}
-@media (max-width:760px){.ocgrid{grid-template-columns:1fr;justify-items:center}}
-.deck{position:relative;width:280px;height:280px}
-.vinyl{width:280px;height:280px;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 2px,#1d1d1d 2px 4px);display:grid;place-items:center;box-shadow:0 20px 50px rgba(0,0,0,.5);animation:spin 4s linear infinite;animation-play-state:paused}
-.vinyl.on{animation-play-state:running}
-.label{width:110px;height:110px;border-radius:50%;background:var(--lbl,#ff5e3a);display:grid;place-items:center;text-align:center;font-weight:800;font-size:12px;color:#fff;padding:10px;transition:background .5s}
-.arm{position:absolute;right:-6px;top:-10px;width:16px;height:150px;border-radius:8px;background:linear-gradient(#ddd,#999);transform-origin:8px 8px;transform:rotate(-30deg);transition:transform .6s;box-shadow:0 6px 12px rgba(0,0,0,.4)}
-.arm.on{transform:rotate(-8deg)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.oc h2{margin:0;font-size:clamp(30px,5vw,44px);font-weight:800;letter-spacing:-.02em}
-.oc .kicker{margin:0 0 6px;color:#ffb703;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
-.oc p{color:#d9d1ee}
-.moods{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
-.mood{font:inherit;font-weight:700;font-size:14px;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 14px;cursor:pointer;transition:all .2s}
-.mood:hover{background:rgba(255,255,255,.16)}
-.mood.on{background:#fff;color:#14101f}
-.np{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 16px;min-height:72px}
-.eq{display:flex;gap:3px;align-items:flex-end;height:28px;flex:0 0 auto}
-.eq i{display:block;width:4px;height:6px;background:#2fe0cf;border-radius:2px}
-.eq.on i{animation:bar .9s ease-in-out infinite alternate}
-.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.45s}.eq i:nth-child(4){animation-delay:.1s}.eq i:nth-child(5){animation-delay:.6s}
-@keyframes bar{from{height:5px}to{height:28px}}
-#vibe{font-weight:600}
-.bridge{margin:22px 0 0;padding:16px 18px;border-left:4px solid #ffb703;background:rgba(255,183,3,.08);border-radius:0 12px 12px 0;color:#fff !important}
-.tickets{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:34px}
-.tk{position:relative;display:flex;background:#fff6e5;color:#2a1c0c;border-radius:14px;overflow:hidden;transition:transform .3s;box-shadow:0 10px 24px rgba(0,0,0,.35)}
-.tk:hover{transform:rotate(-2deg) translateY(-6px)}
-.tk:nth-child(2):hover{transform:rotate(2deg) translateY(-6px)}
-.tk .main{padding:16px;flex:1}
-.tk .stub{width:64px;border-left:2px dashed #d9b98a;display:grid;place-items:center;font-size:26px;background:#ffe9c2;transition:transform .4s}
-.tk:hover .stub{transform:translateX(8px) rotate(6deg)}
-.tk small{display:block;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:10px;color:#c4552d}
-.tk b{display:block;font-size:19px;line-height:1.2;margin:4px 0}
-.tk span{font-size:13px;color:#6b5434}
-.rep{margin-top:26px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px 20px}
-.rep small{display:block;color:#ffb703;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-bottom:4px}
-.rep p{margin:0 0 12px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px;color:#fff}
-.chip.film{background:rgba(255,183,3,.14);border-color:rgba(255,183,3,.35)}
-.tk em{display:block;margin-top:10px;font-style:normal;font-weight:700;font-size:14px;color:#2a1c0c;background:#ffe9c2;border-radius:8px;padding:6px 10px}
-</style>
-<section id="offclock" class="wrap">
-<h2 class="h2 reveal" style="margin-bottom:24px">Off the clock</h2>
-<div class="oc reveal">
-<div class="ocgrid">
-<div class="deck" aria-hidden="true"><div class="vinyl" id="vinyl"><div class="label" id="lbl">PRESS<br>PLAY</div></div><div class="arm" id="arm"></div></div>
-<div>
-<p class="kicker">🎧 Keeper of the aux cord</p>
-<h2>My friends hand me the playlist. Every time.</h2>
-<p>Movies and music are what I love most outside work, mostly Indian films and music, plus the big Western event films on opening weekend. Picking the right song is really about reading the room. Try it: pick one of my playlists.</p>
-<div class="moods" role="group" aria-label="Pick a playlist">
-<button class="mood" data-c="#ff5e3a" data-l="ROAD TRIP<br>WITH ME" data-pl="0P9dggdaDoci9GNWaqtjAt" data-v="Windows down, volume up, nobody touches the aux but me.">🚗 Road Trip with me</button>
-<button class="mood" data-c="#7b3fe4" data-l="RAP<br>2026" data-pl="3dkrbpXTye6GoxXLwpVgol" data-v="Rap on the aux. The volume only goes up from here.">🪩 Rap 2026</button>
-<button class="mood" data-c="#00b3a4" data-l="DREAM<br>SCAPE" data-pl="4PtmDs4RIkvoytyUDhcVhS" data-v="Slow, soulful tracks for when the lights go down.">🌙 Dreamscape</button>
-<button class="mood" data-c="#ffb703" data-l="GET YOU<br>THROUGH<br>THE DAY" data-pl="5b1HDDeayG4VyrLkGMoTB3" data-v="Big energy for the long days. This is the one that keeps me going.">⚡ Get you through the day</button>
-</div>
-<div class="np"><div class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i></div><div><small style="color:#b6aecd;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:11px">Now spinning</small><div id="vibe">Pick a playlist above and I'll read the room, then press play.</div></div></div>
-<div id="player" style="margin-top:12px;border-radius:14px;overflow:hidden;display:none"></div>
-<p class="bridge">That same instinct is how I work. Before I build anything, I read the room: who's in it, what they need, what will land. It's a big reason the stakeholders I work with leave happy.</p>
-</div>
-</div>
-<div class="rep"><small>🔁 On repeat lately</small><p>What's been playing in my headphones recently: Indian hip-hop, plus soundtracks from the films I love.</p><div class="chips"><span class="chip">🎤 Seedhe Maut</span><span class="chip">🎤 KR$NA</span><span class="chip">🎤 Raftaar</span><span class="chip film">🎬 Dhurandhar</span><span class="chip film">🎬 Talaash</span><span class="chip film">🎬 Kai Po Che</span></div></div>
-<div class="tickets">
-<div class="tk"><div class="main"><small>Now showing · Screen 1</small><b>Indian cinema</b><span>My home screen.</span><em>⭐ Favorite so far: Dhurandhar Part 1 &amp; Part 2</em></div><div class="stub">🎬</div></div>
-<div class="tk"><div class="main"><small>Opening weekend · IMAX</small><b>Big Western event films</b><span>The ones that deserve the biggest screen.</span><em>⭐ Favorites: Heart of the Beast, Dune: Part Three</em></div><div class="stub">🍿</div></div>
-</div>
-</div>
-</section>
 
 <style>
 .flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
@@ -347,6 +274,80 @@ details[open] summary::before{content:"− "}
 <div class="sk reveal"><h3>🛠️ Data &amp; Engineering</h3><button class="chip" data-k="python">Python</button><button class="chip" data-k="fastapi">FastAPI</button><button class="chip" data-k="sql">SQL</button><button class="chip" data-k="react">React</button><button class="chip">Databricks</button><button class="chip">Spark</button><button class="chip">Snowflake</button><button class="chip" data-k="fabric">Fabric</button><button class="chip">Docker</button><button class="chip">GCP</button><button class="chip">Git</button></div>
 <div class="sk reveal"><h3>📊 Business Analysis &amp; BI</h3><button class="chip">Requirements gathering</button><button class="chip">Process mapping</button><button class="chip">Stakeholder management</button><button class="chip" data-k="power bi">Power BI</button><button class="chip">Tableau</button><button class="chip">Excel</button></div>
 <div class="sk reveal"><h3>🏢 Enterprise Systems</h3><button class="chip" data-k="workday">Workday</button><button class="chip" data-k="sap">SAP SuccessFactors</button><button class="chip" data-k="ukg">UKG</button><button class="chip" data-k="adp">ADP</button><button class="chip" data-k="salesforce">Salesforce</button><button class="chip">ServiceNow</button></div>
+</div>
+</section>
+
+<style>
+.oc{position:relative;border-radius:28px;padding:36px 24px;background:#14101f;color:#f6f2ff;overflow:hidden;box-shadow:var(--shadow)}
+.oc::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(255,94,58,.35),transparent 40%),radial-gradient(circle at 85% 80%,rgba(123,63,228,.45),transparent 45%);pointer-events:none}
+.oc>*{position:relative}
+.ocgrid{display:grid;grid-template-columns:300px 1fr;gap:32px;align-items:center}
+@media (max-width:760px){.ocgrid{grid-template-columns:1fr;justify-items:center}}
+.deck{position:relative;width:280px;height:280px}
+.vinyl{width:280px;height:280px;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 2px,#1d1d1d 2px 4px);display:grid;place-items:center;box-shadow:0 20px 50px rgba(0,0,0,.5);animation:spin 4s linear infinite;animation-play-state:paused}
+.vinyl.on{animation-play-state:running}
+.label{width:110px;height:110px;border-radius:50%;background:var(--lbl,#ff5e3a);display:grid;place-items:center;text-align:center;font-weight:800;font-size:12px;color:#fff;padding:10px;transition:background .5s}
+.arm{position:absolute;right:-6px;top:-10px;width:16px;height:150px;border-radius:8px;background:linear-gradient(#ddd,#999);transform-origin:8px 8px;transform:rotate(-30deg);transition:transform .6s;box-shadow:0 6px 12px rgba(0,0,0,.4)}
+.arm.on{transform:rotate(-8deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.oc h2{margin:0;font-size:clamp(30px,5vw,44px);font-weight:800;letter-spacing:-.02em}
+.oc .kicker{margin:0 0 6px;color:#ffb703;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+.oc p{color:#d9d1ee}
+.moods{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
+.mood{font:inherit;font-weight:700;font-size:14px;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 14px;cursor:pointer;transition:all .2s}
+.mood:hover{background:rgba(255,255,255,.16)}
+.mood.on{background:#fff;color:#14101f}
+.np{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 16px;min-height:72px}
+.eq{display:flex;gap:3px;align-items:flex-end;height:28px;flex:0 0 auto}
+.eq i{display:block;width:4px;height:6px;background:#2fe0cf;border-radius:2px}
+.eq.on i{animation:bar .9s ease-in-out infinite alternate}
+.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.45s}.eq i:nth-child(4){animation-delay:.1s}.eq i:nth-child(5){animation-delay:.6s}
+@keyframes bar{from{height:5px}to{height:28px}}
+#vibe{font-weight:600}
+.bridge{margin:22px 0 0;padding:16px 18px;border-left:4px solid #ffb703;background:rgba(255,183,3,.08);border-radius:0 12px 12px 0;color:#fff !important}
+.tickets{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:34px}
+.tk{position:relative;display:flex;background:#fff6e5;color:#2a1c0c;border-radius:14px;overflow:hidden;transition:transform .3s;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.tk:hover{transform:rotate(-2deg) translateY(-6px)}
+.tk:nth-child(2):hover{transform:rotate(2deg) translateY(-6px)}
+.tk .main{padding:16px;flex:1}
+.tk .stub{width:64px;border-left:2px dashed #d9b98a;display:grid;place-items:center;font-size:26px;background:#ffe9c2;transition:transform .4s}
+.tk:hover .stub{transform:translateX(8px) rotate(6deg)}
+.tk small{display:block;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:10px;color:#c4552d}
+.tk b{display:block;font-size:19px;line-height:1.2;margin:4px 0}
+.tk span{font-size:13px;color:#6b5434}
+.rep{margin-top:26px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px 20px}
+.rep small{display:block;color:#ffb703;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-bottom:4px}
+.rep p{margin:0 0 12px}
+.rchips{display:flex;flex-wrap:wrap;gap:8px}
+.rchip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px;color:#fff}
+.rchip.film{background:rgba(255,183,3,.14);border-color:rgba(255,183,3,.35)}
+.tk em{display:block;margin-top:10px;font-style:normal;font-weight:700;font-size:14px;color:#2a1c0c;background:#ffe9c2;border-radius:8px;padding:6px 10px}
+</style>
+<section id="offclock" class="wrap">
+<h2 class="h2 reveal" style="margin-bottom:24px">Off the clock</h2>
+<div class="oc reveal">
+<div class="ocgrid">
+<div class="deck" aria-hidden="true"><div class="vinyl" id="vinyl"><div class="label" id="lbl">PRESS<br>PLAY</div></div><div class="arm" id="arm"></div></div>
+<div>
+<p class="kicker">🎧 Keeper of the aux cord</p>
+<h2>My friends hand me the playlist. Every time.</h2>
+<p>Movies and music are what I love most outside work, mostly Indian films and music, plus the big Western event films on opening weekend. Picking the right song is really about reading the room. Try it: pick one of my playlists.</p>
+<div class="moods" role="group" aria-label="Pick a playlist">
+<button class="mood" data-c="#ff5e3a" data-l="ROAD TRIP<br>WITH ME" data-pl="0P9dggdaDoci9GNWaqtjAt" data-v="Windows down, volume up, nobody touches the aux but me.">🚗 Road Trip with me</button>
+<button class="mood" data-c="#7b3fe4" data-l="RAP<br>2026" data-pl="3dkrbpXTye6GoxXLwpVgol" data-v="Rap on the aux. The volume only goes up from here.">🪩 Rap 2026</button>
+<button class="mood" data-c="#00b3a4" data-l="DREAM<br>SCAPE" data-pl="4PtmDs4RIkvoytyUDhcVhS" data-v="Slow, soulful tracks for when the lights go down.">🌙 Dreamscape</button>
+<button class="mood" data-c="#ffb703" data-l="GET YOU<br>THROUGH<br>THE DAY" data-pl="5b1HDDeayG4VyrLkGMoTB3" data-v="Big energy for the long days. This is the one that keeps me going.">⚡ Get you through the day</button>
+</div>
+<div class="np"><div class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i></div><div><small style="color:#b6aecd;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:11px">Now spinning</small><div id="vibe">Pick a playlist above and I'll read the room, then press play.</div></div></div>
+<div id="player" style="margin-top:12px;border-radius:14px;overflow:hidden;display:none"></div>
+<p class="bridge">That same instinct is how I work. Before I build anything, I read the room: who's in it, what they need, what will land. It's a big reason the stakeholders I work with leave happy.</p>
+</div>
+</div>
+<div class="rep"><small>🔁 On repeat lately</small><p>What's been playing in my headphones recently: Indian hip-hop, plus soundtracks from the films I love.</p><div class="rchips"><span class="rchip">🎤 Seedhe Maut</span><span class="rchip">🎤 KR$NA</span><span class="rchip">🎤 Raftaar</span><span class="rchip film">🎬 Dhurandhar</span><span class="rchip film">🎬 Talaash</span><span class="rchip film">🎬 Kai Po Che</span></div></div>
+<div class="tickets">
+<div class="tk"><div class="main"><small>Now showing · Screen 1</small><b>Indian cinema</b><span>My home screen.</span><em>⭐ Favorite so far: Dhurandhar Part 1 &amp; Part 2</em></div><div class="stub">🎬</div></div>
+<div class="tk"><div class="main"><small>Opening weekend · IMAX</small><b>Big Western event films</b><span>The ones that deserve the biggest screen.</span><em>⭐ Favorites: Heart of the Beast, Dune: Part Three</em></div><div class="stub">🍿</div></div>
+</div>
 </div>
 </section>
 
